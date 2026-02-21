@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Start File | Front End Development</title>
+    <meta name="description" content="A simple responsive starter template." />
+    <meta name="author" content="Jake Seegmiller" />
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/styles.min.css" rel="stylesheet" />
+
+    <!-- Fav icon info-->
+
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="manifest" href="site.webmanifest" />
+  </head>
+  <body>
+    <div id="headerWrapper">
+      <header>
+        <!-- use resolution-aware srcset: SVGs scale crisply on all resolutions -->
+        <img src="images/logo.svg" srcset="images/logo@2x.svg 2x, images/logo@3x.svg 3x" alt="logo" width="40" height="40" />
+        <h1>Architecture Skies</h1>
+      </header>
+    </div>
+
+    <div id="navWrapper">
+      <nav>
+        <ul>
+          <li class="active"><a href="">Learn</a></li>
+          <li><a href="">Practice</a></li>
+          <li><a href="">Implement</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!--header img-->
+    <main>
+      <picture class="hero">
+        <source media="(max-width: 700px)" srcset="images/architec_S.webp" />
+        <source media="(max-width: 1100px)" srcset="images/architec_M.webp" />
+        <img src="images/architec_L.webp" alt="Architecture" />
+      </picture>
+      <!--end img-->
+
+      <!--header -->
+      <div id="mainWrapper">
+        <main>
+          <h1>My Video With Captions</h1>
+        </main>
+      </div>
+      <!-- end header-->
+
+      <!-- start video-->
+      <video controls>
+        <source src="media/trimmed_hb.mp4" type="video/mp4" />
+        <source src="media/trimmed_hb.webm" type="video/webm" />
+        <track
+          label="English"
+          kind="subtitles"
+          srclang="en"
+          src="media/jake-en.vtt"
+          default
+        />
+
+        <track
+          label="Español"
+          kind="subtitles"
+          srclang="es"
+          src="media/jake-es.vtt"
+        />
+      </video>
+      <!-- end video-->
+
+      <details>
+        <summary>Video Transcript</summary>
+        <p>
+          JAKE: So we have just a few seconds, I'm Jake, this is Ella, my lovely
+          wife. You are going to describe for us - and I'll help you - the
+          wedding day and any advice you have in just like 50 seconds. ELLA: Okay, the day of the wedding day we went and got breakfast together, then we both got ready. I think you spent some time with your groomsmen.. 
+          JAKE: Yep 
+          ELLA: And then weee had our sealing, which was the best part of the day. And then we took A LOT of pictures. 
+          JAKE: Yeah 
+          ELLA: Then we ate chick-fil-a that my sister brought us. And the
+          reception.. how was the reception?
+          JAKE: UGH. There were a lot of people and everyone that came for me was trying to talk to you and everyone that came for you was trying to talk to you.. so we were like kinda like separated the whole time which was annoying. 
+          ELLA: Yeah. So my advice would be to make the day all about you and your spouse and don't let people separate you.
+        </p>
+      </details>
+    </main>
+
+    <div id="footerWrapper">
+      <footer>
+        <p>&copy; <span id="year">x</span> &bull; Jake Seegmiller</p>
+      </footer>
+    </div>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

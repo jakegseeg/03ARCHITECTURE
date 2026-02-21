@@ -1,0 +1,15 @@
+header, main, footer {
+    max-width: 60rem;
+    margin: auto;
+}
+
+//NAVISG+
+
+nav ul {
+    justify-content: flex-end;
+    li a {
+        padding: .4rem 1rem;
+    }
+}
+
+
